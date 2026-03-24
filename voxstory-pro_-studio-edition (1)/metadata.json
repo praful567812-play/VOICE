@@ -1,0 +1,5 @@
+{
+  "name": "VoxStory Pro: Studio Edition",
+  "description": "Ultra-premium AI voiceover engine with voice cloning, custom pronunciation, and pro creator controls. Optimized for high-end Hindi, Hinglish, and English narration.",
+  "requestFramePermissions": ["microphone"]
+}
